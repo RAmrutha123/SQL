@@ -1,0 +1,11 @@
+
+create table  employee(emp_id int primary key, emp_name varchar(50), department varchar(50),salary decimal(10,2));
+
+insert into employee values(1, 'Alice Johnson', 'HR', 50000.00);
+insert into employee values(2,'Bob Smith','IT',65000.00);
+insert into employee values(3,'Charlie Brown','Finance',70000.00);
+insert into employee values(4,'David Wilson','IT',72000.00);
+insert into employee values(5,'Ella White','HR',48000.00);
+insert into employee values(6,'Frank Green', 'HR', 55000.00);
+
+select emp_name from employee;
